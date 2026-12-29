@@ -1,0 +1,14 @@
+[
+    {
+        "category_id": 1,
+        "name": "Food",
+        "allowed_type": "expense",
+        "color": "red"
+    },
+    {
+        "category_id": 2,
+        "name": "Salary",
+        "allowed_type": "income",
+        "color": "green"
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "transaction_id": 1,
+        "title": "Salary",
+        "amount": 1500.0,
+        "date": "2026-12-29",
+        "transaction_type": "income",
+        "category_id": 2,
+        "source_wallet_id": null,
+        "destination_wallet_id": 1
+    },
+    {
+        "transaction_id": 2,
+        "title": "Transport",
+        "amount": 100.0,
+        "date": "2026-12-29",
+        "transaction_type": "expense",
+        "category_id": 1,
+        "source_wallet_id": 1,
+        "destination_wallet_id": null
+    },
+    {
+        "transaction_id": 3,
+        "title": "Test Salary",
+        "amount": 1000.0,
+        "date": "2026-12-29",
+        "transaction_type": "income",
+        "category_id": 2,
+        "source_wallet_id": null,
+        "destination_wallet_id": 1
+    }
+]
