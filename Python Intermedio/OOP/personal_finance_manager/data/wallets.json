@@ -1,0 +1,8 @@
+[
+    {
+        "wallet_id": 1,
+        "name": "Bank",
+        "currency": "USD",
+        "initial_balance": 500
+    }
+]
